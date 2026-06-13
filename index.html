@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Travel Planner</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+
+    <div id="loader">
+        <h1>AI Travel</h1>
+    </div>
+
+
+    <header>
+        <nav>
+            <div class="logo">
+                ✈ AI Travel
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#planner">Planner</a></li>
+                <li><a href="#budget">Budget</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="icons">
+                <button id="theme-btn">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <div class="menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>
+                Explore The World With AI
+            </h1>
+
+            <p>
+                Plan your dream trip smarter, faster and easier.
+            </p>
+
+
+            <div class="search-box">
+
+                <input type="text" placeholder="Search your destination...">
+
+                <button>
+                    Search
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <section id="destinations">
+
+        <h2 class="title">
+            Popular Destinations
+        </h2>
+
+
+        <div class="cards">
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf">
+
+                <h3>
+                    Japan 🇯🇵
+                </h3>
+
+                <p>
+                    Tokyo, Kyoto, Mount Fuji
+                </p>
+
+                <button>
+                    Explore
+                </button>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f">
+
+                <h3>
+                    Switzerland 🇨🇭
+                </h3>
+
+                <p>
+                    Alps, Zurich, Lucerne
+                </p>
+
+                <button>
+                    Explore
+                </button>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+
+                <h3>
+                    France 🇫🇷
+                </h3>
+
+                <p>
+                    Paris, Eiffel Tower, Nice
+                </p>
+
+                <button>
+                    Explore
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <section id="planner">
+
+        <h2 class="title">
+            AI Trip Planner
+        </h2>
+
+
+        <div class="planner-box">
+
+
+            <input id="place" placeholder="Destination">
+
+
+            <input id="days" type="number" placeholder="Days">
+
+
+            <select id="type">
+
+                <option>
+                    Solo
+                </option>
+
+                <option>
+                    Family
+                </option>
+
+                <option>
+                    Friends
+                </option>
+
+                <option>
+                    Couple
+                </option>
+
+            </select>
+
+
+            <button id="generate">
+                Generate Plan
+            </button>
+
+
+            <div id="result">
+
+                Your AI trip plan will appear here.
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <section id="budget">
+
+        <h2 class="title">
+            Travel Budget Calculator
+        </h2>
+
+
+        <div class="budget-box">
+
+
+            <input id="traveler" type="number" placeholder="Number of Travelers">
+
+
+            <input id="trip-days" type="number" placeholder="Days">
+
+
+            <select id="hotel">
+
+                <option value="1000">
+                    Budget Hotel
+                </option>
+
+                <option value="3000">
+                    Standard Hotel
+                </option>
+
+
+                <option value="7000">
+                    Luxury Hotel
+                </option>
+
+
+            </select>
+
+
+            <button id="calculate">
+                Calculate Budget
+            </button>
+
+
+            <h3 id="total">
+                Total Budget: ₹0
+            </h3>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <section class="schedule">
+
+        <h2 class="title">
+            Trip Schedule
+        </h2>
+
+
+        <input id="task" placeholder="Add Activity">
+
+
+        <button id="add-task">
+            Add Activity
+        </button>
+
+
+        <ul id="list">
+
+        </ul>
+
+
+    </section>
+
+    <section id="contact">
+
+        <h2 class="title">
+            Contact Us
+        </h2>
+
+
+        <form id="form">
+
+            <input type="text" placeholder="Your Name">
+
+
+            <input type="email" placeholder="Your Email">
+
+
+            <textarea placeholder="Message">
+</textarea>
+
+
+            <button>
+                Send Message
+            </button>
+
+
+        </form>
+
+
+    </section>
+
+
+
+
+    <footer>
+
+        <p>
+            © 2026 AI Travel Planner
+        </p>
+
+    </footer>
+
+
+    <script src="script.js">
+    </script>
+
+
+</body>
+
+</html>
